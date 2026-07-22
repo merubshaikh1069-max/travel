@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Travel Agency Website </title>
+
+     <!-- font awesome cdn link -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+      <!-- custom css file link -->
+       <link rel="stylesheet" href="style.css">
+      
+</head>
+<body>
+    <!-- header section starts -->
+
+   <header>
+
+    <div id="menu-bar" class="fas fa-bars"></div>
+
+
+    <a href="#" class="logo"> <span>T</span>ravel </a>
+    
+    <nav class="navbar">
+        <a href="#home"> Home </a>
+        <a href="#book"> Booking </a>
+        <a href="#destination"> Destinations </a>
+        <a href="#services"> Services </a>
+        <a href="#contact"> Contact </a>
+    </nav>
+     <div class="icons">
+        <i class="fas fa-search" id="search-btn"></i>
+        <i class="fas fa-user" id="login-btn"></i>
+     </div>
+      <form action="" class="search-bar-container">
+        <input type="search" id="search-bar" placeholder="search here...">
+        <label for="search-bar" class="fas fa-search"> </label>
+      </form>  
+
+       </header>
+    
+    <!-- header section ends -->
+       
+    <!-- login form section starts -->
+
+   <div class="login-form-container"> 
+
+    <i class="fas fa-time" id="form-close"></i>
+    <form action="">
+        <h3> Login</h3>
+        <input type="email" class="box" placeholder="Enter your email">
+        <input type="password" class="box" placeholder="Enter your password">
+        <input type="submit" value="login now" class="btn">
+        <input type="checkbox" id="remember">
+        <label for="remember"> remember me</label>
+        <p> forget password? <a href="#"> click here </a></p>
+        <p> don't have an account? <a href="#"> register now </a></p>
+    </form>
+</div>
+
+<!-- login form section ends -->
+
+<!-- home section starts -->
+
+<section class="home" id="home">
+    <div class="content">
+        <h3> Adventure is worthwhile</h3>
+        <p> discover new places with us, adventure awaits</p>
+        <a href="#" class="btn"> discover more </a>
+    </div>
+    <div class="controls">
+
+        <span class="vid-btn active" data-src="img and video/vid1.mp4"></span>
+        <span class="vid-btn" data-src="img and video/vid2.mp4"></span>
+        <span class="vid-btn" data-src="img and video/vid3.mp4"></span>
+    </div>
+
+    <div class="video-container">
+        <video src="img and video/vid1.mp4" id="video-slider" loop autoplay muted></video>
+    </div>
+</section>
+
+<!-- home section ends -->
+
+<!-- book section starts -->
+ 
+<section class="book" id="book">
+    
+    <h1 class="heading">
+        <span>b</span>
+        <span>o</span>
+        <span>o</span>
+        <span>k</span>
+        <span class="space"></span>
+        <span>n</span>
+        <span>o</span>
+        <span>w</span>
+    </h1>
+
+    <div class="row">
+       <div class="image">
+           <img src="./img and video/flight1.jpg" alt="image">
+       </div>
+       <form action="">
+         <div class="inputBox">
+            <h3> where to </h3>
+            <input type="text" placeholder="place name" required>
+         </div>
+         <div class="inputBox">
+            <h3> how many </h3>
+            <input type="number" placeholder="number of guests" required>
+         </div>
+        <div class="inputBox">
+            <h3> arrivals </h3>
+            <input type="date" required>
+         </div>
+        <div class="inputBox">
+            <h3> leaving </h3>
+            <input type="date" required>
+        </div> 
+          <input type="submit" class="btn" value="book now">   
+          
+       </form>
+    </div>
+
+</section>
+
+<!-- book section ends -->
+
+ <!-- destination section starts -->
+
+  <section class="destination" id="destination">
+
+   <h1 class="heading">
+        <span>d</span>
+        <span>e</span>
+        <span>s</span>
+        <span>t</span>
+        <span>i</span>
+        <span>n</span>
+        <span>a</span>
+        <span>t</span>
+        <span>i</span>
+        <span>o</span>
+        <span>n</span>
+        <span>s</span>
+    </h1>
+  
+    <div class="box-container">
+  
+       <div class="box">
+        <img src="img and video/makkah.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Saudi Arabia </h3>
+            <p> <b> Makakah </b> the holiest city in islam and one of the most spiritually significant destinations in the world.
+            every year, millions of   </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+       </div>
+
+     <div class="box">
+        <img src="img and video/taj mehal.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Delhi </h3>
+            <p> <b> Taj mehal </b> one of the most breathtaking monuments in the world, the taj mahal is a must-visit 
+                destination for anyone traveling to india </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+       </div>
+    </div>
+
+     <div class="box">
+        <img src="img and video/faisal masjid.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Islamabad </h3>
+            <p> <b> faisal masjid </b> is one of the most magnificient and recognizable landmarks of pakistan </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+       </div>
+    </div>
+
+     <div class="box">
+        <img src="img and video/blue masjid.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Turkey </h3>
+            <p> <b> Blue Mosque, istanbul </b> standing gracefully in the heart of istanbul, the magnificient blue mosque is one of turkey's most iconic landmarks </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+    </div>
+     
+    <div class="box">
+        <img src="img and video/british museum.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> London </h3>
+            <p> <b> British Museum </b>  located in the heart of london, the world-famous british museum is one of the most visited and celebrated 
+                museums on the planet  </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+       </div>
+    </div>
+
+     <div class="box">
+        <img src="img and video/cotton castle2.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Turkey </h3>
+            <p> <b> cotton castle </b> is one of the turkeys most breathtaking natural attractions. Its famous for 
+                its dazzling white terraces formed by mineral-rich thermal waters flowing down the hillside. </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+       </div>
+
+ <div class="box">
+        <img src="img and video/museum of the future1.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Dubai (U.A.E) </h3>
+            <p> <b> mueseum of the future </b>, one of dubai's most iconic and futuristics landmarks. </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+    </div>
+
+ <div class="box">
+        <img src="img and video/U.M.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> England </h3>
+            <p> <b> university of manchesters </b> is one of the united kingdoms leading universities. known for its rich 
+                academic heritage and beautiful campus </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+       </div>
+
+ <div class="box">
+        <img src="img and video/kapadokya.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Turkey </h3>
+            <p> <b> cappadocia </b>, one of turkey's most unique and unforgettable destinations. it is famous for it's extraordinary landscapes, 
+                ancient cave dwellings, and colorful hot air balloons floating across the sky. </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+       </div>
+      
+       <div class="box">
+        <img src="img and video/egypt.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Egypt </h3>
+            <p> <b> egypt </b> is a beautiful country full of history culture, and adventure. it is famous for its ancient 
+                monuments and warm hospitality. </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+       </div>
+
+       <div class="box">
+        <img src="img and video/tower bridge1.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> London (U.K) </h3>
+            <p> <b> tower bridge </b> is one of london's most famous and photographed landmarks. tower bridge is a must-visit 
+                attraction for anyone  exploring the british capital </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+       </div>
+
+       <div class="box">
+        <img src="img and video/palais garnier.jpg" alt="">
+        <div class="content">
+            <h3> <i class="fas fa-map-marker-alt"></i> Paris </h3>
+            <p> <b> palais garnier </b>, one of the most magnificient landmarks in paris. Also known as the opera 
+                garnier,this stunning 19th century opera house is a masterpiece of architecture and a symbol of french art and cuture </p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="price"> $90.00 <span>$120.00</span></div>
+            <a href="#" class="btn"> book now</a>
+        </div>
+       </div>
+
+    </div>
+</section>
+ <!-- destination section ends -->
+
+<!-- services section starts -->
+
+<section class="services" id="services">
+    
+    <h1 class="heading">
+        <span>s</span>
+        <span>e</span>
+        <span>r</span>
+        <span>v</span>
+        <span>i</span>
+        <span>c</span>
+        <span>e</span>
+        <span>s</span>
+    </h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <i class="fas fa-hotel"></i>
+            <h3>Affordable Hotel</h3>
+            <p> we provide a wide range of affordable hotel with easy booking, flexible options and trysted accommodations
+                your comfort is always our priority. so you can focus on making unforgettable memories. </p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-utensils"></i>
+            <h3>food and drinks</h3>
+            <p> We make sure you enjoy tasty and fresh food during your trip. our travel packages include good meal services 
+                to keep you comfortable and happy. </p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-bullhorn"></i>
+            <h3>safety guide</h3>
+            <p> your safety is our top priority. we provide professional safety guide services to make 
+                your journey smooth, secure and stress-free. </p>
+        </div>
+    
+        <div class="box">
+            <i class="fas fa-globe-asia"></i>
+            <h3>around the world</h3>
+            <p> we offer travel services to destinations all around the world. whether you are traveling for holiday, 
+                buisness, or pilgrimage, we help you plan a smooth and comfortablejourney. </p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-plane"></i>
+            <h3>fastest travel</h3>
+            <p> We understand that your time is valuable. that's why we offer fast and efficient travel services 
+                to make your journey quick, smooth aand stree-free. </p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-hiking"></i>
+            <h3>adventures</h3>
+            <p> our aadventure trvel services are perfect for trvelers who love nature, thrill and unforgetable memories.</p>
+        </div>
+    </div>
+</section>
+
+ <!-- services section ends -->
+
+<!-- contact section starts -->
+
+<section class="contact">
+
+     <h1 class="heading">
+        <span>c</span>
+        <span>o</span>
+        <span>n</span>
+        <span>t</span>
+        <span>a</span>
+        <span>c</span>
+        <span>t</span>
+    </h1>
+
+    <div class="row">
+        <div class="image">
+            <img src="img and video/passport.jpg" alt="">
+        </div>
+
+        <form action="">
+            <div class="inputBox">
+                <input type="text" placeholder="name">
+                <input type="email" placeholder="email">
+            </div>
+
+            <div class="inputBox">
+                <input type="number" placeholder="number">
+                <input type="text" placeholder="subject">
+            </div>
+            <textarea placeholder="message" name="" id="" cols="30" rows="10"></textarea>
+            <input type="submit" class="btn" value="send message">
+        </form>
+    </div>
+</section>
+
+<!-- contact section ends -->
+
+<!-- footer section starts -->
+
+<section class="footer">
+
+    <div class="box-container">
+
+        <div class="box">
+            <h3>About Us</h3>
+            <p> welcome to our travel agency, your trusted partner in creating unforgettable journeys. we are dedicated to providing
+                reliable, comfortable and affordable travel services for individuals families and groups.   </p>
+        </div>
+    <div class="box">
+        <h3>Branch Locations</h3>
+        <a href="#"> Pakistan</a>
+        <a href="#"> USA </a>
+        <a href="#"> London </a>
+        <a href="#"> Paris </a>
+    </div>
+
+    <div class="box">
+        <h3>Quick Links </h3>
+        <a href="#"> home</a>
+        <a href="#"> book</a>
+        <a href="#"> destinations </a>
+        <a href="#"> services </a>
+        <a href="#"> contact </a>
+    </div>
+
+    <div class="box">
+        <h3> follow us </h3>
+        <a href="#"> facebook</a>
+        <a href="#"> instagram</a>
+        <a href="#"> linkedin </a>
+    </div>
+
+    </div>
+
+    <h1 class="credit"> created by <span> Miss.web designer </span> all rights reserved!</h1>
+</section>
+
+
+
+
+<!-- footer section ends -->
+
+
+    <!-- custom js file link -->
+       <script src="script.js" defer></script>
+
+</body>
+</html>
